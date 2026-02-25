@@ -1,0 +1,306 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="fr"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1">&lt;title&gt;Formulaire Client - Ultra Premium&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1">*{box-sizing:border-box;font-family:'Inter',sans-serif}</p>
+<p class="p1">body{</p>
+<p class="p1">margin:0;</p>
+<p class="p1">background:linear-gradient(135deg,#0f172a,#1e293b,#111827);</p>
+<p class="p1">color:#fff;</p>
+<p class="p1">display:flex;</p>
+<p class="p1">justify-content:center;</p>
+<p class="p1">padding:40px 15px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.container{</p>
+<p class="p1">width:100%;</p>
+<p class="p1">max-width:900px;</p>
+<p class="p1">background:rgba(255,255,255,0.05);</p>
+<p class="p1">backdrop-filter:blur(20px);</p>
+<p class="p1">border-radius:25px;</p>
+<p class="p1">padding:40px;</p>
+<p class="p1">box-shadow:0 30px 80px rgba(0,0,0,0.5);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">h1{text-align:center;margin-bottom:5px}</p>
+<p class="p1">.subtitle{text-align:center;color:#cbd5e1;margin-bottom:30px}</p>
+<p class="p2"><br></p>
+<p class="p1">.progress-bar{</p>
+<p class="p1">height:8px;</p>
+<p class="p1">background:#1e293b;</p>
+<p class="p1">border-radius:20px;</p>
+<p class="p1">overflow:hidden;</p>
+<p class="p1">margin-bottom:30px;</p>
+<p class="p1">}</p>
+<p class="p1">.progress{</p>
+<p class="p1">height:100%;</p>
+<p class="p1">width:0%;</p>
+<p class="p1">background:linear-gradient(90deg,#3b82f6,#06b6d4);</p>
+<p class="p1">transition:0.4s;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.section{</p>
+<p class="p1">margin-bottom:30px;</p>
+<p class="p1">padding:25px;</p>
+<p class="p1">border-radius:18px;</p>
+<p class="p1">background:rgba(255,255,255,0.08);</p>
+<p class="p1">border:1px solid rgba(255,255,255,0.1);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">label{display:block;margin-bottom:6px;font-weight:500}</p>
+<p class="p2"><br></p>
+<p class="p1">input,textarea{</p>
+<p class="p1">width:100%;</p>
+<p class="p1">padding:12px;</p>
+<p class="p1">border-radius:12px;</p>
+<p class="p1">border:none;</p>
+<p class="p1">margin-bottom:15px;</p>
+<p class="p1">background:rgba(255,255,255,0.1);</p>
+<p class="p1">color:#fff;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">input:focus,textarea:focus{</p>
+<p class="p1">outline:none;</p>
+<p class="p1">box-shadow:0 0 0 2px #3b82f6;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.add-btn{</p>
+<p class="p1">background:#3b82f6;</p>
+<p class="p1">border:none;</p>
+<p class="p1">padding:8px 14px;</p>
+<p class="p1">border-radius:10px;</p>
+<p class="p1">color:white;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">margin-top:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.remove-btn{</p>
+<p class="p1">background:#ef4444;</p>
+<p class="p1">border:none;</p>
+<p class="p1">padding:5px 10px;</p>
+<p class="p1">border-radius:8px;</p>
+<p class="p1">color:white;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">margin-top:5px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.drop-zone{</p>
+<p class="p1">border:2px dashed #3b82f6;</p>
+<p class="p1">padding:20px;</p>
+<p class="p1">border-radius:15px;</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">margin-bottom:15px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.preview img{</p>
+<p class="p1">max-width:100px;</p>
+<p class="p1">border-radius:10px;</p>
+<p class="p1">margin:5px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.submit-btn{</p>
+<p class="p1">width:100%;</p>
+<p class="p1">padding:15px;</p>
+<p class="p1">border:none;</p>
+<p class="p1">border-radius:15px;</p>
+<p class="p1">background:linear-gradient(90deg,#3b82f6,#06b6d4);</p>
+<p class="p1">color:white;</p>
+<p class="p1">font-size:16px;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">margin-top:20px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.success-message{</p>
+<p class="p1">display:none;</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">padding:20px;</p>
+<p class="p1">background:#16a34a;</p>
+<p class="p1">border-radius:15px;</p>
+<p class="p1">margin-top:20px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">canvas{</p>
+<p class="p1">background:white;</p>
+<p class="p1">border-radius:10px;</p>
+<p class="p1">cursor:crosshair;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">@media(max-width:600px){</p>
+<p class="p1">.container{padding:25px}</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="container"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h1&gt;Formulaire Client Premium&lt;/h1&gt;</p>
+<p class="p1">&lt;p class="subtitle"&gt;Merci de compléter les informations ci-dessous&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="progress-bar"&gt;&lt;div class="progress" id="progress"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;form id="clientForm"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="section"&gt;</p>
+<p class="p1">&lt;label&gt;Nom&lt;/label&gt;</p>
+<p class="p1">&lt;input type="text" required&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;label&gt;Prénom&lt;/label&gt;</p>
+<p class="p1">&lt;input type="text" required&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;label&gt;Nom de la marque&lt;/label&gt;</p>
+<p class="p1">&lt;input type="text"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;label&gt;Biographie&lt;/label&gt;</p>
+<p class="p1">&lt;textarea rows="4"&gt;&lt;/textarea&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="section"&gt;</p>
+<p class="p1">&lt;h3&gt;Photos&lt;/h3&gt;</p>
+<p class="p1">&lt;div id="photos"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;button type="button" class="add-btn" onclick="addUpload('photos','image/*')"&gt;+ Ajouter photo&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="section"&gt;</p>
+<p class="p1">&lt;h3&gt;Vidéos&lt;/h3&gt;</p>
+<p class="p1">&lt;div id="videos"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;button type="button" class="add-btn" onclick="addUpload('videos','video/*')"&gt;+ Ajouter vidéo&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="section"&gt;</p>
+<p class="p1">&lt;h3&gt;Produits&lt;/h3&gt;</p>
+<p class="p1">&lt;div id="produits"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;button type="button" class="add-btn" onclick="addProduit()"&gt;+ Ajouter produit&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="section"&gt;</p>
+<p class="p1">&lt;h3&gt;Signature électronique&lt;/h3&gt;</p>
+<p class="p1">&lt;canvas id="signature" width="500" height="150"&gt;&lt;/canvas&gt;</p>
+<p class="p1">&lt;button type="button" class="remove-btn" onclick="clearSignature()"&gt;Effacer signature&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button type="submit" class="submit-btn"&gt;Envoyer&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="success-message" id="successMessage"&gt;</p>
+<p class="p1">✅ Informations envoyées avec succès !</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/form&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">let progress=document.getElementById("progress");</p>
+<p class="p1">let form=document.getElementById("clientForm");</p>
+<p class="p2"><br></p>
+<p class="p1">form.addEventListener("input",updateProgress);</p>
+<p class="p2"><br></p>
+<p class="p1">function updateProgress(){</p>
+<p class="p1">let inputs=form.querySelectorAll("input[required]");</p>
+<p class="p1">let filled=0;</p>
+<p class="p1">inputs.forEach(i=&gt;{if(i.value.trim()!=="")filled++});</p>
+<p class="p1">let percent=(filled/inputs.length)*100;</p>
+<p class="p1">progress.style.width=percent+"%";</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function addUpload(section,acceptType){</p>
+<p class="p1">let container=document.getElementById(section);</p>
+<p class="p1">let wrapper=document.createElement("div");</p>
+<p class="p2"><br></p>
+<p class="p1">wrapper.innerHTML=`</p>
+<p class="p1">&lt;div class="drop-zone"&gt;Glisser ou cliquer pour ajouter&lt;/div&gt;</p>
+<p class="p1">&lt;input type="file" accept="${acceptType}" style="display:none"&gt;</p>
+<p class="p1">&lt;button type="button" class="remove-btn"&gt;Supprimer&lt;/button&gt;</p>
+<p class="p1">&lt;div class="preview"&gt;&lt;/div&gt;</p>
+<p class="p1">`;</p>
+<p class="p2"><br></p>
+<p class="p1">let dropZone=wrapper.querySelector(".drop-zone");</p>
+<p class="p1">let input=wrapper.querySelector("input");</p>
+<p class="p1">let preview=wrapper.querySelector(".preview");</p>
+<p class="p1">let removeBtn=wrapper.querySelector(".remove-btn");</p>
+<p class="p2"><br></p>
+<p class="p1">dropZone.onclick=()=&gt;input.click();</p>
+<p class="p2"><br></p>
+<p class="p1">input.onchange=e=&gt;{</p>
+<p class="p1">let file=e.target.files[0];</p>
+<p class="p1">if(file &amp;&amp; acceptType.includes("image")){</p>
+<p class="p1">let reader=new FileReader();</p>
+<p class="p1">reader.onload=()=&gt;preview.innerHTML=`&lt;img src="${reader.result}"&gt;`;</p>
+<p class="p1">reader.readAsDataURL(file);</p>
+<p class="p1">}</p>
+<p class="p1">};</p>
+<p class="p2"><br></p>
+<p class="p1">removeBtn.onclick=()=&gt;wrapper.remove();</p>
+<p class="p2"><br></p>
+<p class="p1">container.appendChild(wrapper);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function addProduit(){</p>
+<p class="p1">let container=document.getElementById("produits");</p>
+<p class="p1">let wrapper=document.createElement("div");</p>
+<p class="p2"><br></p>
+<p class="p1">wrapper.innerHTML=`</p>
+<p class="p1">&lt;input type="text" placeholder="Nom du produit"&gt;</p>
+<p class="p1">&lt;textarea placeholder="Description du produit"&gt;&lt;/textarea&gt;</p>
+<p class="p1">&lt;button type="button" class="remove-btn"&gt;Supprimer&lt;/button&gt;</p>
+<p class="p1">`;</p>
+<p class="p2"><br></p>
+<p class="p1">wrapper.querySelector(".remove-btn").onclick=()=&gt;wrapper.remove();</p>
+<p class="p2"><br></p>
+<p class="p1">container.appendChild(wrapper);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">form.addEventListener("submit",function(e){</p>
+<p class="p1">e.preventDefault();</p>
+<p class="p1">document.getElementById("successMessage").style.display="block";</p>
+<p class="p1">form.reset();</p>
+<p class="p1">progress.style.width="0%";</p>
+<p class="p1">});</p>
+<p class="p2"><br></p>
+<p class="p1">let canvas=document.getElementById("signature");</p>
+<p class="p1">let ctx=canvas.getContext("2d");</p>
+<p class="p1">let drawing=false;</p>
+<p class="p2"><br></p>
+<p class="p1">canvas.addEventListener("mousedown",()=&gt;drawing=true);</p>
+<p class="p1">canvas.addEventListener("mouseup",()=&gt;drawing=false);</p>
+<p class="p1">canvas.addEventListener("mousemove",draw);</p>
+<p class="p2"><br></p>
+<p class="p1">function draw(e){</p>
+<p class="p1">if(!drawing)return;</p>
+<p class="p1">ctx.lineWidth=2;</p>
+<p class="p1">ctx.lineCap="round";</p>
+<p class="p1">ctx.strokeStyle="black";</p>
+<p class="p1">ctx.lineTo(e.offsetX,e.offsetY);</p>
+<p class="p1">ctx.stroke();</p>
+<p class="p1">ctx.beginPath();</p>
+<p class="p1">ctx.moveTo(e.offsetX,e.offsetY);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function clearSignature(){</p>
+<p class="p1">ctx.clearRect(0,0,canvas.width,canvas.height);</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
